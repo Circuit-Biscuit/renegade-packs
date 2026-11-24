@@ -1,0 +1,38 @@
+# Signs the packs that changed and commits their manifests. Started by hand only (Actions minutes),
+# on Linux. The key is the repository secret PACK_SIGNING_KEY: written to a file only the runner's
+# user can read, used by openssl, removed, and never printed.
+name: Sign packs
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sign:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Sign
+        env:
+          PACK_SIGNING_KEY: ${{ secrets.PACK_SIGNING_KEY }}
+        run: |
+          set -eu
+          key="$RUNNER_TEMP/pack-signing.key.pem"
+          trap 'rm -f "$key"' EXIT
+          umask 077
+          printf '%s\n' "$PACK_SIGNING_KEY" > "$key"
+          python3 tools/sign.py --key "$key" --check pack-signing.pub.pem
+      - name: Commit
+        run: |
+          set -eu
+          git add -A -- '*/manifest.json' '*/manifest.json.sig'
+          if git diff --cached --quiet; then
+            echo "Nothing changed."
+            exit 0
+          fi
+          git -c user.name="github-actions[bot]" \
+              -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+              commit -m "Sign packs"
+          git push
