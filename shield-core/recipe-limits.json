@@ -1,0 +1,30 @@
+{
+  "about": "Seed copy of the shield-core pack's limits for recipes (docs/specs/recipes.md, Validation). headers: the only values a recipe's `headers` may set, by header. scriptlets: the uBlock Origin scriptlets a recipe that is not from a pack may inject (`##+js(name, …)`); a pack recipe may use any. Widening either is a security decision (D5).",
+  "headers": {
+    "referer": [
+      "https://www.google.com/",
+      "https://www.bing.com/",
+      "https://duckduckgo.com/",
+      "https://t.co/",
+      "https://www.facebook.com/",
+      "https://www.reddit.com/"
+    ],
+    "user-agent": []
+  },
+  "scriptlets": [
+    "abort-on-property-read",
+    "abort-on-property-write",
+    "abort-current-script",
+    "abort-on-stack-trace",
+    "set-constant",
+    "json-prune",
+    "no-setTimeout-if",
+    "no-setInterval-if",
+    "no-fetch-if",
+    "no-xhr-if",
+    "prevent-addEventListener",
+    "remove-attr",
+    "remove-class",
+    "noeval-if"
+  ]
+}
