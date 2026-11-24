@@ -16,6 +16,7 @@ one before it used again.
 | `consent` | Cookie Monster: DuckDuckGo's autoconsent and its rules, and Renegade's tables | From the next start |
 | `lists` | The index of filter lists and host lists: where each comes from, its mirrors, whether it is on by default | From the next start |
 | `search` | The search engines the address bar offers, and the default | From the next start |
+| `destinations` | How the address bar groups the pages of a site into destinations (URL patterns) | From the next start |
 
 `shield-core`'s `scriptlets.json` is not here: Renegade's renderer reads the copy built into the
 app until the scriptlets travel with the page rules.
