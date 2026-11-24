@@ -1,0 +1,11 @@
+{
+  "name": "destinations",
+  "version": 1,
+  "files": [
+    {
+      "path": "destinations.json",
+      "size": 911,
+      "hash": "sha256:de6b85a647960e45431dc091972720d647ed02694bf2ed8a429c3659bc1e4008"
+    }
+  ]
+}

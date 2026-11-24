@@ -1,0 +1,21 @@
+{
+  "name": "consent",
+  "version": 1,
+  "files": [
+    {
+      "path": "autoconsent.js",
+      "size": 185352,
+      "hash": "sha256:9dbc115c0415a4e4e56bceb5416164c60126ba708f08162e02bee1c5a02d95a9"
+    },
+    {
+      "path": "consent.json",
+      "size": 1393,
+      "hash": "sha256:ddee2e6859268141786015161c3d1817e314aa4654c8f3653a778e06851ff936"
+    },
+    {
+      "path": "rules.json",
+      "size": 530203,
+      "hash": "sha256:3404cf315c849453b22a3b3f3e1cc51c6db24a0b65c1f3d09fb5c226d426a1f4"
+    }
+  ]
+}

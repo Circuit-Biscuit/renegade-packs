@@ -1,0 +1,11 @@
+{
+  "name": "lists",
+  "version": 1,
+  "files": [
+    {
+      "path": "lists.json",
+      "size": 5780,
+      "hash": "sha256:43ccbfcba8dbb0f3f3d100556a79e57c911cb1f5d05bddb7422176cac76a5491"
+    }
+  ]
+}

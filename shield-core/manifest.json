@@ -1,0 +1,51 @@
+{
+  "name": "shield-core",
+  "version": 1,
+  "files": [
+    {
+      "path": "heuristics.json",
+      "size": 2608,
+      "hash": "sha256:4346f9da494316177b4713fd34e396e50c0180aec0507e2e8648a946eb5349b1"
+    },
+    {
+      "path": "integrity.txt",
+      "size": 1943,
+      "hash": "sha256:ce1192ac5436c69299a233f2e7560fb8ba73d1591a0487c05a30739e6101109f"
+    },
+    {
+      "path": "params.txt",
+      "size": 1152,
+      "hash": "sha256:3501c87e26ec95f29eae7e8ea6d61cc939cc96d5f7bb3b70c10f10fc9753376a"
+    },
+    {
+      "path": "recipe-limits.json",
+      "size": 956,
+      "hash": "sha256:bdc3227e0a3e3ec86a45f63c05defa5d4453b512bcf8a49605498968943249d6"
+    },
+    {
+      "path": "sponsored.txt",
+      "size": 1172,
+      "hash": "sha256:fe5832317e72bfab8aaabcfeaf8e79a704dbd41185b0428807d600e349f40b10"
+    },
+    {
+      "path": "stand-ins.json",
+      "size": 186651,
+      "hash": "sha256:15a8d8ed308873730de01a88d52e0e1cca27062988eb11f82dbbe4823f6e16b8"
+    },
+    {
+      "path": "unwrap.json",
+      "size": 1470,
+      "hash": "sha256:bb5ad6b8e1757a36288e56ca87eb7291b68ed44da6eac43e842e43c781328932"
+    },
+    {
+      "path": "wall-loaders.txt",
+      "size": 788,
+      "hash": "sha256:eb0d649b7832d44b801ea16a0e434c1bc0f8abcccf48c68b70ec0caed2b4b05a"
+    },
+    {
+      "path": "walls.json",
+      "size": 1226,
+      "hash": "sha256:7125dba17275fd742328ca1ee3f2c937a47de2c53f2b274409afe775dd449c11"
+    }
+  ]
+}
