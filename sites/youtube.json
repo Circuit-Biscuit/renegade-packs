@@ -1,9 +1,9 @@
 {
-  "id": "pack:youtube.com:1",
+  "id": "pack:youtube.com:2",
   "site": "youtube.com",
   "origin": "pack",
-  "version": 1,
-  "created": "2026-11-24",
+  "version": 2,
+  "created": "2026-11-28",
   "purpose": ["ads"],
   "filters": [
     "||youtube.com/api/stats/ads^",
@@ -32,6 +32,8 @@
     "youtube.com##ytd-rich-item-renderer:has(ytd-ad-slot-renderer)",
     "youtube.com##ytd-enforcement-message-view-model",
     "youtube.com##tp-yt-paper-dialog:has(ytd-enforcement-message-view-model)",
+    "youtube.com##snackbar-container > div:has(> snackbar-view-model):has-text(Experiencing interruptions?)",
+    "youtube.com##yt-notification-action-renderer:has-text(Experiencing interruptions?)",
     "youtube.com##+js(set-constant, ytInitialPlayerResponse.adPlacements, undefined)",
     "youtube.com##+js(set-constant, ytInitialPlayerResponse.playerAds, undefined)",
     "youtube.com##+js(set-constant, ytInitialPlayerResponse.adSlots, undefined)",
