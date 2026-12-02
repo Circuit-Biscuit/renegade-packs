@@ -1,0 +1,16 @@
+{
+  "name": "crlset",
+  "version": 1,
+  "files": [
+    {
+      "path": "crl-set.b64",
+      "size": 44653,
+      "hash": "sha256:19aa5a4b55683f9e7d258e72ff636e5ad6340fdc4e1bf3283f33c8717a710f9c"
+    },
+    {
+      "path": "license.txt",
+      "size": 1558,
+      "hash": "sha256:3dbd2c90050b652d63656481c3e5871c52261575292db77d4ea63419f187a55b"
+    }
+  ]
+}

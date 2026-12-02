@@ -1,6 +1,6 @@
 {
   "name": "shield-core",
-  "version": 1,
+  "version": 2,
   "files": [
     {
       "path": "heuristics.json",
@@ -13,14 +13,24 @@
       "hash": "sha256:ce1192ac5436c69299a233f2e7560fb8ba73d1591a0487c05a30739e6101109f"
     },
     {
+      "path": "owners.json",
+      "size": 1997,
+      "hash": "sha256:ea69569e9a13a318c2700bcd9d115dce30c0265a2318ae7dee8ce4fb3594463b"
+    },
+    {
       "path": "params.txt",
       "size": 1152,
       "hash": "sha256:3501c87e26ec95f29eae7e8ea6d61cc939cc96d5f7bb3b70c10f10fc9753376a"
     },
     {
       "path": "recipe-limits.json",
-      "size": 956,
-      "hash": "sha256:bdc3227e0a3e3ec86a45f63c05defa5d4453b512bcf8a49605498968943249d6"
+      "size": 1809,
+      "hash": "sha256:5ab504a7d78b594cf00f47518174f585385a809f2902bc5dc5d7fa06e064bde1"
+    },
+    {
+      "path": "sponsorblock.json",
+      "size": 959,
+      "hash": "sha256:35c22762987a3f142521187deed2e499d33b2f995b7080d99eb14bedaec19699"
     },
     {
       "path": "sponsored.txt",

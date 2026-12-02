@@ -1,0 +1,11 @@
+{
+  "name": "nudges",
+  "version": 1,
+  "files": [
+    {
+      "path": "nudges.json",
+      "size": 5351,
+      "hash": "sha256:f2fcc76405065997ef57ab3b8714a52d0f35e4caa3cc6ca7c6550a89dbe7e7ab"
+    }
+  ]
+}

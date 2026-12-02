@@ -1,0 +1,11 @@
+{
+  "name": "models",
+  "version": 1,
+  "files": [
+    {
+      "path": "models.json",
+      "size": 5302,
+      "hash": "sha256:8f169723072a58c71004931fe2aa1e0767eccebbac9adb0423436975f052091b"
+    }
+  ]
+}
