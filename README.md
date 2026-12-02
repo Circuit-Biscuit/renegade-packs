@@ -59,6 +59,6 @@ Renegade (`LICENSE`). Two packs carry others' work under their licences:
 - `consent/autoconsent.js` and `consent/rules.json`: DuckDuckGo's
   [autoconsent](https://github.com/duckduckgo/autoconsent), MPL-2.0, unchanged.
 - `crlset/crl-set.b64`: Google's CRLSet, under the Chromium component's BSD-style licence
-  (`crlset/LICENSE`).
+  (`crlset/license.txt`).
 - `shield-core/sponsorblock.json` is Renegade's; the segments it fetches are SponsorBlock's,
   CC BY-NC-SA 4.0 ([sponsor.ajay.app](https://sponsor.ajay.app)), never kept here.
