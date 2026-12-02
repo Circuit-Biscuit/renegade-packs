@@ -11,12 +11,15 @@ one before it used again.
 
 | Pack | What | Used by Renegade |
 |---|---|---|
-| `shield-core` | Shield's own data: stand-ins for blocked scripts, the integrity allowlist, list-free heuristics, tracking parameters, redirect trackers, sponsored-content rules, anti-adblock wall phrases, wall loaders, the limits on recipes | At once; `recipe-limits.json`, `wall-loaders.txt` and the script stand-ins from the next start |
+| `shield-core` | Shield's own data: stand-ins for blocked scripts, the integrity allowlist, list-free heuristics, tracking parameters, redirect trackers, sponsored-content rules, SponsorBlock's settings, anti-adblock wall phrases, wall loaders, the sites big sites serve their own code from (`owners.json`), the limits on recipes and the players a rebuilt page links to | At once; `recipe-limits.json`, `wall-loaders.txt` and the script stand-ins from the next start |
 | `sites` | Built-in recipes for particular sites, one file each (YouTube) | At once |
 | `consent` | Cookie Monster: DuckDuckGo's autoconsent and its rules, and Renegade's tables | From the next start |
 | `lists` | The index of filter lists and host lists: where each comes from, its mirrors, whether it is on by default | From the next start |
 | `search` | The search engines the address bar offers, and the default | From the next start |
 | `destinations` | How the address bar groups the pages of a site into destinations (URL patterns) | From the next start |
+| `crlset` | Chromium's certificate revocation list (Google's CRLSet), base64 | From the next start |
+| `models` | The local AI's model catalog | From the next start |
+| `nudges` | The free-alternative nudges | From the next start |
 
 `shield-core`'s `scriptlets.json` is not here: Renegade's renderer reads the copy built into the
 app until the scriptlets travel with the page rules.
@@ -43,10 +46,8 @@ the key is at hand.
 
 ## Where Renegade fetches from
 
-While this repository is private, Renegade cannot download from it without a token, and no token
-may ship in the app. So Renegade has no packs source yet, and runs on its seed copies; a run can be
-pointed at a local copy (`renegade --packs-source=http://127.0.0.1:8000/`). Once this repository is
-public, Renegade fetches from `https://raw.githubusercontent.com/Circuit-Biscuit/renegade-packs/main/`.
+Renegade fetches from `https://raw.githubusercontent.com/Circuit-Biscuit/renegade-packs/main/`.
+A run can be pointed at a local copy (`renegade --packs-source=http://127.0.0.1:8000/`).
 
 ## Licences
 
@@ -57,3 +58,7 @@ Renegade (`LICENSE`). Two packs carry others' work under their licences:
   ([gorhill/uBlock](https://github.com/gorhill/uBlock)).
 - `consent/autoconsent.js` and `consent/rules.json`: DuckDuckGo's
   [autoconsent](https://github.com/duckduckgo/autoconsent), MPL-2.0, unchanged.
+- `crlset/crl-set.b64`: Google's CRLSet, under the Chromium component's BSD-style licence
+  (`crlset/license.txt`).
+- `shield-core/sponsorblock.json` is Renegade's; the segments it fetches are SponsorBlock's,
+  CC BY-NC-SA 4.0 ([sponsor.ajay.app](https://sponsor.ajay.app)), never kept here.
