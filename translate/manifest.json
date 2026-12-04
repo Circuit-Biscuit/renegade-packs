@@ -1,0 +1,11 @@
+{
+  "name": "translate",
+  "version": 1,
+  "files": [
+    {
+      "path": "translate.json",
+      "size": 4939,
+      "hash": "sha256:2176f32ea039b3acf07d83d5e31cf6bd30b9cbf620e00c11a2571825473fc8f1"
+    }
+  ]
+}
