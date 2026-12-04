@@ -1,6 +1,6 @@
 {
   "name": "translate",
-  "version": 1,
+  "version": 2,
   "files": [
     {
       "path": "translate.json",
