@@ -20,7 +20,7 @@ one before it used again.
 | `crlset` | Chromium's certificate revocation list (Google's CRLSet), base64 | From the next start |
 | `models` | The local AI's model catalog | From the next start |
 | `nudges` | The free-alternative nudges | From the next start |
-| `translate` | The languages the page translator names and offers: code, the language detector's code, English and native names | From the next start |
+| `translate` | The languages the page translator names and offers: code, the language detector's code, English and native names; the on-device translator's engine and models (`models.json`: addresses, sizes, hashes) and the engine's glue (`bergamot-translator.js`). The files themselves are assets of a `translate-models-<date>` release of this repository, Renegade's copy of Mozilla's (MPL-2.0, Renegade D178) | From the next start |
 
 `shield-core`'s `scriptlets.json` is not here: Renegade's renderer reads the copy built into the
 app until the scriptlets travel with the page rules.
