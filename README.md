@@ -20,6 +20,7 @@ one before it used again.
 | `crlset` | Chromium's certificate revocation list (Google's CRLSet), base64 | From the next start |
 | `models` | The local AI's model catalog | From the next start |
 | `nudges` | The free-alternative nudges | From the next start |
+| `translate` | The languages the page translator names and offers: code, the language detector's code, English and native names | From the next start |
 
 `shield-core`'s `scriptlets.json` is not here: Renegade's renderer reads the copy built into the
 app until the scriptlets travel with the page rules.
