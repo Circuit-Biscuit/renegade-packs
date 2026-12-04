@@ -1,7 +1,17 @@
 {
   "name": "translate",
-  "version": 2,
+  "version": 3,
   "files": [
+    {
+      "path": "bergamot-translator.js",
+      "size": 99827,
+      "hash": "sha256:972fa0450146fe06f4006a2ba56e8c4834403e27873cfe47fb3ba85aa7b9b082"
+    },
+    {
+      "path": "models.json",
+      "size": 136363,
+      "hash": "sha256:8d7dd859fc1843bb9756857a912047035253f70127e1dcb7e705186195076620"
+    },
     {
       "path": "translate.json",
       "size": 4939,
