@@ -1,11 +1,11 @@
 {
   "name": "sites",
-  "version": 2,
+  "version": 3,
   "files": [
     {
       "path": "youtube.json",
-      "size": 4045,
-      "hash": "sha256:f4404aa7c08d9ec4d852939198226cdf837f877992946c6ced6560b828fbf505"
+      "size": 4165,
+      "hash": "sha256:cf71ff23ae90466ee0c600fb7577540eeebfa5552a13dd9bf02a8569355204c8"
     }
   ]
 }
